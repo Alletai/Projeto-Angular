@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './test.css',
   templateUrl: './test.html',
 })
-export class Test {}
+export class Test {
+  protected readonly title = signal("testeando");
+  
+
+  Submit(){
+    window.alert("testeando o botão");
+  }
+}

@@ -1,3 +1,5 @@
 <h1>Testando uma nova rota para ver se eu aprendi</h1>
 
-<p>Conclusão: Eu aprendi 👌</p>
+<p>Conclusão: Eu aprendi 👌 {{ title() }}</p>
+
+<button [attr.title]='title()' (click)="Submit()" > teste</button>
