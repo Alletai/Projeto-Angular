@@ -9,8 +9,11 @@ import { Component, signal } from '@angular/core';
 export class Test {
   protected readonly title = signal("testeando");
   
+  mostrarTitulo = false;
 
-  Submit(){
-    window.alert("testeando o botão");
+  Submit(event: any) {
+    window.alert(`Testeando o evento ${event}`);
   }
+
+  listItems = ["Item 1", "Item 2", "Item 3", "Item 4", "Item 5"];
 }
