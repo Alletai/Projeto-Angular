@@ -2,7 +2,8 @@
 
 <p>Conclusão: Eu aprendi 👌 {{ title() }}</p>
 
-<button [attr.title]='title()' (click)="Submit($event)" > teste</button>
+<button [attr.title]='title()' (click)="Submit()" > teste</button>
+<button (click)="log()">Logar evento</button>
 @if(mostrarTitulo){
     <h1>{{ title() }}</h1>
 }@else{
@@ -12,3 +13,6 @@
 @for (item of listItems; track item){
     <h1>{{ item }}</h1>
 }
+
+<h1 id="propVindaDoAlem">{{ PropVindaDoAlem }}</h1>
+<h1 id="nomePersonalizado">{{ NomePersonalizado }}</h1>
